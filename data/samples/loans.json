@@ -1,0 +1,33 @@
+{
+  "_id": {
+    "$oid": "66e500000000000000000000"
+  },
+  "schemaVersion": 1,
+  "copyId": {
+    "$oid": "66c300000000000000000002"
+  },
+  "bookId": {
+    "$oid": "66b200000000000000000001"
+  },
+  "bookTitle": "Designing Data-Intensive Applications",
+  "memberId": {
+    "$oid": "66d400000000000000000001"
+  },
+  "memberName": "Aigerim Sadykova",
+  "status": "returned",
+  "borrowedAt": {
+    "$date": "2026-11-02T10:15:00Z"
+  },
+  "dueAt": {
+    "$date": "2026-11-16T18:00:00Z"
+  },
+  "returnedAt": {
+    "$date": "2026-11-19T11:40:00Z"
+  },
+  "renewals": 0,
+  "fine": {
+    "amountKzt": 300,
+    "daysLate": 3,
+    "paid": false
+  }
+}

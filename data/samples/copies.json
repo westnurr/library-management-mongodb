@@ -1,0 +1,19 @@
+{
+  "_id": {
+    "$oid": "66c300000000000000000001"
+  },
+  "schemaVersion": 1,
+  "bookId": {
+    "$oid": "66b200000000000000000001"
+  },
+  "title": "Designing Data-Intensive Applications",
+  "barcode": "BC-000481",
+  "status": "available",
+  "location": {
+    "room": "A2",
+    "shelf": "005.74"
+  },
+  "acquiredAt": {
+    "$date": "2024-02-12T00:00:00Z"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_id": {
+    "$oid": "66a100000000000000000001"
+  },
+  "schemaVersion": 1,
+  "name": "Martin Kleppmann",
+  "country": "DE"
+}

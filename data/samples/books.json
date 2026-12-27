@@ -1,0 +1,26 @@
+{
+  "_id": {
+    "$oid": "66b200000000000000000001"
+  },
+  "schemaVersion": 1,
+  "isbn": "9781449373320",
+  "title": "Designing Data-Intensive Applications",
+  "authors": [
+    {
+      "authorId": {
+        "$oid": "66a100000000000000000001"
+      },
+      "name": "Martin Kleppmann"
+    }
+  ],
+  "subjects": [
+    "databases",
+    "distributed systems"
+  ],
+  "language": "en",
+  "publishedYear": 2017,
+  "copies": {
+    "total": 4,
+    "available": 2
+  }
+}

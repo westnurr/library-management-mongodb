@@ -1,0 +1,48 @@
+{
+  "_id": {
+    "$oid": "66d400000000000000000001"
+  },
+  "schemaVersion": 1,
+  "cardNumber": "LIB-2024-00317",
+  "fullName": "Aigerim Sadykova",
+  "email": "a.sadykova@example.com",
+  "type": "student",
+  "status": "active",
+  "joinedAt": {
+    "$date": "2024-09-03T00:00:00Z"
+  },
+  "unpaidFinesKzt": 300,
+  "activeReservations": 0,
+  "currentLoans": [
+    {
+      "loanId": {
+        "$oid": "66e500000000000000000001"
+      },
+      "copyId": {
+        "$oid": "66c300000000000000000020"
+      },
+      "bookId": {
+        "$oid": "66b200000000000000000003"
+      },
+      "title": "Database System Concepts",
+      "dueAt": {
+        "$date": "2027-01-08T18:00:00Z"
+      }
+    },
+    {
+      "loanId": {
+        "$oid": "66e500000000000000000002"
+      },
+      "copyId": {
+        "$oid": "66c300000000000000000010"
+      },
+      "bookId": {
+        "$oid": "66b200000000000000000002"
+      },
+      "title": "Clean Code",
+      "dueAt": {
+        "$date": "2026-12-30T18:00:00Z"
+      }
+    }
+  ]
+}

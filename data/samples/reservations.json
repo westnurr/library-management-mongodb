@@ -1,0 +1,17 @@
+{
+  "_id": {
+    "$oid": "66f600000000000000000001"
+  },
+  "schemaVersion": 1,
+  "bookId": {
+    "$oid": "66b200000000000000000002"
+  },
+  "bookTitle": "Clean Code",
+  "memberId": {
+    "$oid": "66d400000000000000000002"
+  },
+  "status": "waiting",
+  "createdAt": {
+    "$date": "2026-12-20T09:30:00Z"
+  }
+}
